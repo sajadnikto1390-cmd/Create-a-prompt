@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sajjad Fatemi | سجاد فاطمی | ساخت پرامپت پوستر و پروفایل</title>
+<meta name="description" content="سجاد فاطمی؛ نمونه پوستر، پرامپت‌ساز پوستر و پرامپت‌ساز پروفایل با هوش مصنوعی.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--paper:#fff;--ink:#1f1b0f;--muted:#6b6450;--line:#efe6c8;--accent:#FFC21A;--accent-hover:#f2b000;--deep:#8a5f00;--tint:#FFF7DC;--r:16px}
+*{box-sizing:border-box;min-width:0}
+img,svg,video{max-width:100%}
+html{scroll-behavior:smooth;scroll-padding-top:76px;overflow-x:clip;max-width:100%;overscroll-behavior-x:none}
+body{margin:0;overflow-x:clip;max-width:100%;overflow-wrap:anywhere;background:var(--bg);color:var(--ink);font:400 16px/1.9 Vazirmatn,Tahoma,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.logo{text-decoration:none;display:flex;flex-direction:column;line-height:1.25;align-items:flex-start}
+.logo b{font:800 19px Fraunces,Georgia,serif;direction:ltr;letter-spacing:.2px}
+.logo span{font-size:13px;font-weight:700;color:var(--deep)}
+nav{display:flex;gap:4px}
+nav a{text-decoration:none;padding:6px 14px;border-radius:99px;font-size:14px;white-space:nowrap;color:var(--muted)}
+nav a:hover{background:var(--tint);color:var(--ink)}
+.hero{padding:56px 0 36px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center}
+.hero h1{margin:0;font:800 clamp(44px,8vw,80px)/1.05 Fraunces,Georgia,serif;direction:ltr;text-align:right}
+.hero .fa-name{display:inline-block;margin:6px 0 16px;font-size:clamp(22px,4vw,32px);font-weight:800;background:linear-gradient(transparent 55%,var(--accent) 55%);padding:0 6px}
+.hero p{margin:0 0 24px;color:var(--muted);font-size:17px}
+.btn{display:inline-block;border:0;cursor:pointer;font:700 15px Vazirmatn,Tahoma,sans-serif;padding:12px 24px;border-radius:99px;background:var(--accent);color:var(--ink);text-decoration:none}
+.btn:hover{background:var(--accent-hover)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.ghost:hover{background:var(--tint)}
+.btn.big{width:100%;padding:15px 24px;font-size:17px}
+.hero .btns{display:flex;gap:10px;flex-wrap:wrap}
+.collage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.collage img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:var(--r);background:var(--tint)}
+.collage img:nth-child(2){margin-top:28px}
+section{padding:44px 0}
+section>.wrap>h2{margin:0 0 20px;font-size:clamp(24px,4vw,32px);font-weight:800;line-height:1.5}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.gallery img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:var(--r);background:var(--tint);border:1px solid var(--line)}
+pre{direction:ltr;text-align:left;white-space:pre-wrap;background:#fffaf0;border:1px solid var(--line);border-radius:12px;padding:14px;font:13px/1.7 ui-monospace,Menlo,Consolas,monospace;overflow:auto;margin:10px 0}
+.tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.tab{font:700 15px Vazirmatn,Tahoma,sans-serif;padding:10px 22px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;color:var(--muted)}
+.tab[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+.builder{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;align-items:start}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.panel[hidden]{display:none}
+.grp{margin:22px 0 4px;padding-top:14px;border-top:1px dashed var(--line);font-size:13px;font-weight:800;color:var(--deep);letter-spacing:.3px}
+.grp:first-child{margin-top:0;border:0;padding:0}
+.fld{min-width:0}
+.other{margin-top:6px;font-size:13px!important;padding:8px 12px!important;border-style:dashed!important;background:#fffdf5!important}
+.other::placeholder{color:#a79d80}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+label{display:block;font-weight:700;font-size:14px;margin:12px 0 4px}
+label small{font-weight:400;color:var(--muted)}
+input[type=text],select,textarea{width:100%;font:400 15px Vazirmatn,Tahoma,sans-serif;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px var(--tint)}
+textarea{min-height:64px;resize:vertical}
+.pal{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:flex;align-items:center;gap:8px;padding:6px 10px;border:1.5px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;font:400 13px Vazirmatn,Tahoma,sans-serif;color:var(--ink)}
+.chip[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 3px var(--tint);font-weight:700}
+.sw{display:flex;direction:ltr}
+.sw i{width:18px;height:18px;border-radius:50%;border:2px solid #fff;margin-inline-start:-6px;box-shadow:0 0 0 1px var(--line)}
+.sw i:first-child{margin-inline-start:0}
+.custom{display:flex;gap:8px;align-items:center;margin-top:8px;font-size:13px;color:var(--muted)}
+.custom input{width:44px;height:34px;padding:0;border:1px solid var(--line);border-radius:8px;background:#fff}
+.hex{direction:ltr;font:12px ui-monospace,Menlo,monospace;color:var(--muted);margin-top:6px}
+.actions{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.out{position:sticky;top:80px}
+.out h3{margin:0 0 4px;font-size:18px}
+.out pre{max-height:380px;min-height:160px;cursor:pointer}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.support{background:var(--accent);color:var(--ink);border-radius:22px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.support h2{margin:0;font-size:26px}
+.support .num{direction:ltr;font:800 28px Fraunces,Georgia,serif;display:block;margin-bottom:10px;text-align:center}
+.support .num{text-decoration:none;color:var(--ink)}
+.support .btns{display:flex;gap:8px}
+.support .btns .btn{flex:1}
+.support .btn{background:var(--ink);color:#fff;display:block;text-align:center}
+.support .num{display:block}
+.support .btn:hover{background:#000}
+footer{padding:24px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:9px 18px;border-radius:99px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+.toast.on{opacity:1}
+@media(max-width:860px){.hero,.builder{grid-template-columns:minmax(0,1fr)}.out{position:static}.hero h1{text-align:center}.hero{text-align:center}.hero .btns{justify-content:center}.gallery{gap:10px}}
+@media(max-width:480px){.row2{grid-template-columns:minmax(0,1fr)}.wrap{padding:0 14px}header .wrap{gap:6px}nav{gap:0}.hero h1{font-size:clamp(34px,11vw,56px)}.support .num{font-size:24px}.support{padding:22px 16px}.panel{padding:14px}.support{padding:24px}nav a{padding:6px 9px;font-size:13px}}
+@media(max-width:360px){nav a{padding:5px 6px;font-size:12px}.logo b{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top"><b>Sajjad Fatemi</b><span>سجاد فاطمی</span></a>
+  <nav aria-label="منوی اصلی"><a href="#examples">نمونه‌کارها</a><a href="#builder">پرامپت‌ساز</a><a href="#support">پشتیبانی</a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1>Sajjad Fatemi</h1>
+    <div class="fa-name">سجاد فاطمی</div>
+    <p>پرامپت پوستر و پروفایل را در چند ثانیه بساز. رایگان و بدون ثبت‌نام.</p>
+    <div class="btns"><a class="btn" href="#builder">ساخت پرامپت</a><a class="btn ghost" href="#examples">نمونه‌ها</a></div>
+  </div>
+  <div class="collage" aria-hidden="true">
+    <img src="https://raha-poster-lab.vercel.app/examples/lash-thumb.webp" alt="">
+    <img src="https://raha-poster-lab.vercel.app/examples/scooter-thumb.webp" alt="">
+    <img src="https://raha-poster-lab.vercel.app/examples/bubble-tea-thumb.webp" alt="">
+  </div>
+</div>
+
+<section id="examples"><div class="wrap">
+  <h2>نمونه‌کارها</h2>
+  <div class="gallery">
+    <img src="https://raha-poster-lab.vercel.app/examples/lash-poster.webp" alt="پوستر استودیو مژه" loading="lazy">
+    <img src="https://raha-poster-lab.vercel.app/examples/scooter-poster.webp" alt="پوستر نونا موتور" loading="lazy">
+    <img src="https://raha-poster-lab.vercel.app/examples/bubble-tea-poster.webp" alt="پوستر بابل تیله" loading="lazy">
+  </div>
+</div></section>
+
+<section id="builder"><div class="wrap">
+  <h2>پرامپت خودت را بساز</h2>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="t-poster" aria-selected="true" data-tab="poster">ساخت پوستر</button>
+    <button class="tab" role="tab" id="t-profile" aria-selected="false" data-tab="profile">ساخت پروفایل</button>
+  </div>
+
+  <div class="builder">
+    <div>
+      <!-- Poster form -->
+      <div class="panel" id="poster">
+        <div class="grp">اطلاعات اصلی</div>
+        <label for="po-topic">موضوع پوستر</label><input type="text" id="po-topic" placeholder="مثلا: کافه، آموزشگاه زبان، فروشگاه لباس">
+        <div class="row2">
+          <div><label for="po-brand">نام برند <small>(اختیاری)</small></label><input type="text" id="po-brand"></div>
+          <div><label for="po-head">عنوان اصلی</label><input type="text" id="po-head"></div>
+        </div>
+        <div class="row2"><div class="fld"><label for="po-goal">هدف پوستر</label><select id="po-goal"><option value="service introduction">معرفی خدمات</option><option value="product promotion">تبلیغ محصول</option><option value="announcement">اطلاع‌رسانی</option><option value="event promotion">معرفی رویداد</option><option value="sales and order collection">فروش و ثبت سفارش</option><option value="sale and discount campaign">تخفیف و حراج</option><option value="grand opening">افتتاحیه</option><option value="workshop or webinar invitation">کارگاه و وبینار</option><option value="job recruitment">استخدام</option><option value="holiday or occasion greeting">تبریک مناسبت</option><option value="brand introduction">معرفی برند</option><option value="concert or festival">کنسرت و جشنواره</option></select><input type="text" class="other" id="po-goal-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="هدف پوستر (دلخواه)"></div><div class="fld"><label for="po-size">ابعاد</label><select id="po-size"><option value="9:16 — 1080x1920">9:16 استوری (۱۰۸۰×۱۹۲۰)</option><option value="4:5 — 1080x1350">4:5 پست اینستاگرام (۱۰۸۰×۱۳۵۰)</option><option value="1:1 — 1080x1080">1:1 مربع (۱۰۸۰×۱۰۸۰)</option><option value="3:4 — 1200x1600">3:4 پوستر عمودی (۱۲۰۰×۱۶۰۰)</option><option value="2:3 — 1000x1500">2:3 پینترست (۱۰۰۰×۱۵۰۰)</option><option value="16:9 — 1920x1080">16:9 افقی / یوتیوب (۱۹۲۰×۱۰۸۰)</option><option value="2:1 — 1600x800">2:1 بنر وب (۱۶۰۰×۸۰۰)</option><option value="3:1 — 1500x500">3:1 هدر و کاور (۱۵۰۰×۵۰۰)</option><option value="A4 portrait (1:1.414) — 2480x3508">A4 چاپی (۲۴۸۰×۳۵۰۸)</option><option value="A3 portrait (1:1.414) — 3508x4961">A3 چاپی (۳۵۰۸×۴۹۶۱)</option><option value="5:7 — 3000x4200">50×70 بنر چاپی (۳۰۰۰×۴۲۰۰)</option></select><input type="text" class="other" id="po-size-o" placeholder="ابعاد دلخواه، مثلا 1500x1000" aria-label="ابعاد (دلخواه)"></div></div>
+        <div class="grp">طراحی</div>
+        <div class="row2"><div class="fld"><label for="po-style">سبک طراحی</label><select id="po-style"><option value="Editorial Minimal">مینیمال ادیتوریال</option><option value="Premium Product">محصول لوکس</option><option value="Playful Modern">شاد و مدرن</option><option value="Bold Typography">تایپوگرافی پررنگ</option><option value="Cinematic Minimal">سینمایی مینیمال</option><option value="Retro Poster">رترو</option><option value="Glassmorphism">شیشه‌ای</option><option value="Hand-drawn Illustration">تصویرسازی دست‌کشیده</option><option value="Flat Vector Illustration">فلت وکتور</option><option value="3D Rendered">سه‌بعدی</option><option value="Mixed-media Collage">کلاژ</option><option value="Persian traditional ornamental">ایرانی و سنتی</option><option value="Luxury Black and Gold">لوکس مشکی و طلایی</option><option value="Soft Pastel">پاستلی و ملایم</option><option value="Neon Nightlife">نئون و شبانه</option><option value="Japanese Minimalism">مینیمال ژاپنی</option><option value="Grunge Street Style">گرنج و خیابانی</option><option value="Isometric Illustration">ایزومتریک</option><option value="Swiss International Style">سوییسی و گرید</option><option value="Watercolor">آبرنگ</option></select><input type="text" class="other" id="po-style-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="سبک طراحی (دلخواه)"></div><div class="fld"><label for="po-mood">حال و هوا</label><select id="po-mood"><option value="luxurious and premium">لوکس و گران‌قیمت</option><option value="joyful and energetic">شاد و پرانرژی</option><option value="calm and soothing">آرام و دلنشین</option><option value="serious and professional">جدی و حرفه‌ای</option><option value="warm and friendly">صمیمی و گرم</option><option value="nostalgic">نوستالژیک</option><option value="young and bold">جوان و پرشور</option><option value="fresh and natural">سالم و طبیعی</option><option value="exciting and dramatic">هیجان‌انگیز</option><option value="mysterious">مرموز</option></select><input type="text" class="other" id="po-mood-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="حال و هوا (دلخواه)"></div></div>
+        <div class="row2"><div class="fld"><label for="po-comp">چیدمان</label><select id="po-comp"><option value="single hero subject centered">تک سوژه در مرکز</option><option value="asymmetrical with generous negative space">نامتقارن با فضای خالی</option><option value="layered with depth">لایه‌ای و عمق‌دار</option><option value="split color blocking">دو بخش رنگی</option><option value="oversized cropped subject">سوژه بزرگ و برش‌خورده</option><option value="modular grid layout">چیدمان شبکه‌ای</option><option value="framed with a clean border">قاب و حاشیه</option><option value="dynamic diagonal composition">مورب و پویا</option></select><input type="text" class="other" id="po-comp-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="چیدمان (دلخواه)"></div><div class="fld"><label for="po-bg">پس‌زمینه</label><select id="po-bg"><option value="solid clean color background">رنگ ساده</option><option value="smooth gradient background">گرادیان</option><option value="subtle paper texture">بافت کاغذ</option><option value="photographic scene related to the topic">عکس مرتبط با موضوع</option><option value="geometric pattern">الگوی هندسی</option><option value="subtle Persian arabesque pattern">الگوی ایرانی (اسلیمی)</option><option value="floating abstract shapes">اشکال شناور</option><option value="studio backdrop with soft shadows">استودیو سایه‌دار</option></select><input type="text" class="other" id="po-bg-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="پس‌زمینه (دلخواه)"></div></div>
+        <label for="po-subject">تصویر اصلی</label><textarea id="po-subject" placeholder="مثلا: یک فنجان قهوه روی میز چوبی با نور صبحگاهی"></textarea>
+        <div class="grp">رنگ‌ها</div>
+        <div class="pal" data-pal="poster"></div>
+        <div class="custom"><span>رنگ دلخواه:</span><input type="color" id="po-custom" value="#FFC21A" aria-label="رنگ دلخواه"></div>
+        <div class="hex" id="po-hex"></div>
+        <label for="po-colortxt">رنگ دلخواه دیگه‌ای هست؟ <small>(اگه بنویسی جایگزین رنگ‌های بالا می‌شه)</small></label>
+        <input type="text" id="po-colortxt" placeholder="مثلا: سبز زیتونی و کرم، یا #1A6B5C">
+        <div class="grp">متن‌ها</div>
+        <div class="row2">
+          <div><label for="po-cta">فراخوان اقدام <small>(اختیاری)</small></label><input type="text" id="po-cta"></div>
+          <div><label for="po-desc">توضیح کوتاه <small>(اختیاری)</small></label><input type="text" id="po-desc"></div>
+        </div>
+        <div class="actions"><button class="btn" id="po-go">ساخت پرامپت</button><button class="btn ghost" id="po-reset" type="button">پاک کردن</button></div>
+      </div>
+
+      <!-- Profile form -->
+      <div class="panel" id="profile" hidden>
+        <div class="grp">نوع کار</div>
+        <div class="fld"><label for="pr-mode">می‌خوای چی بسازی؟</label>
+        <select id="pr-mode"><option value="new">ساخت پروفایل جدید</option><option value="edit">ادیت عکس خودم (عکس مرجع دارم)</option></select></div>
+        <div class="row2"><div class="fld"><label for="pr-use">کاربرد</label><select id="pr-use"><option value="Instagram">اینستاگرام</option><option value="LinkedIn (formal)">لینکدین</option><option value="Telegram and WhatsApp">تلگرام و واتس‌اپ</option><option value="resume and personal website">رزومه و سایت شخصی</option><option value="gaming and social media">گیم و شبکه‌ها</option><option value="YouTube channel">یوتیوب</option><option value="X (Twitter)">توییتر / X</option><option value="business card">کارت ویزیت</option><option value="group or channel avatar">پروفایل گروه و کانال</option><option value="podcast or speaker bio">پادکست و اسپیکر</option></select><input type="text" class="other" id="pr-use-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="کاربرد (دلخواه)"></div><div class="fld"><label for="pr-role">شغل <small>(اختیاری)</small></label><input type="text" id="pr-role" placeholder="طراح، مربی، برنامه‌نویس"></div></div>
+
+        <div class="grp">ظاهر</div>
+        <div class="row2"><div class="fld"><label for="pr-gender">جنسیت</label><select id="pr-gender"><option value="man">مرد</option><option value="woman">زن</option><option value="teenage boy">پسر نوجوان</option><option value="teenage girl">دختر نوجوان</option></select><input type="text" class="other" id="pr-gender-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="جنسیت (دلخواه)"></div><div class="fld"><label for="pr-age">سن</label><select id="pr-age"><option value="under 18">زیر ۱۸</option><option value="in their early 20s">۱۸ تا ۲۵</option><option value="in their late 20s">۲۵ تا ۳۰</option><option value="in their 30s" selected>۳۰ تا ۴۰</option><option value="in their 40s">۴۰ تا ۵۰</option><option value="in their 50s">۵۰ تا ۶۰</option><option value="over 60">بالای ۶۰</option></select><input type="text" class="other" id="pr-age-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="سن (دلخواه)"></div></div>
+        <label for="pr-look">مو، ریش، رنگ پوست <small>(اختیاری)</small></label><textarea id="pr-look" placeholder="مثلا: موی کوتاه مشکی، ریش مرتب، پوست گندمی"></textarea>
+        <div class="row2"><div class="fld"><label for="pr-outfit">لباس</label><select id="pr-outfit"><option value="a tailored formal suit">کت و شلوار رسمی</option><option value="a smart casual blazer">کت اسپرت</option><option value="a crisp plain shirt">پیراهن ساده</option><option value="a clean plain t-shirt">تی‌شرت ساده</option><option value="a stylish hoodie">هودی</option><option value="a leather jacket">ژاکت چرم</option><option value="a turtleneck sweater">یقه‌اسکی</option><option value="traditional Persian clothing">لباس سنتی ایرانی</option><option value="athletic sportswear">لباس ورزشی</option><option value="a white lab coat">روپوش سفید</option><option value="a winter coat and scarf">پالتو زمستانی</option><option value="elegant evening wear">لباس مجلسی</option></select><input type="text" class="other" id="pr-outfit-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="لباس (دلخواه)"></div><div class="fld"><label for="pr-acc">اکسسوری</label><select id="pr-acc"><option value="none">بدون اکسسوری</option><option value="sunglasses">عینک آفتابی</option><option value="prescription glasses">عینک طبی</option><option value="a wristwatch">ساعت مچی</option><option value="headphones">هدفون</option><option value="a hat">کلاه</option><option value="a scarf">شال و روسری</option><option value="a necklace and earrings">گردنبند و گوشواره</option><option value="a tie or bow tie">کراوات یا پاپیون</option><option value="a camera hanging from the neck">دوربین عکاسی</option><option value="a laptop or notebook in hand">لپ‌تاپ یا دفتر</option></select><input type="text" class="other" id="pr-acc-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="اکسسوری (دلخواه)"></div></div>
+        <div class="row2"><div class="fld"><label for="pr-expr">حالت چهره</label><select id="pr-expr"><option value="a subtle confident smile">لبخند ملایم</option><option value="a warm natural smile">لبخند گرم</option><option value="a serious, focused look">جدی و متمرکز</option><option value="a mysterious, artistic look">مرموز و هنری</option><option value="a big joyful laugh">خنده از ته دل</option><option value="a calm, thoughtful look">آرام و متفکر</option><option value="a playful, cheeky look">پرانرژی و شیطون</option><option value="a determined, authoritative look">مقتدر و مصمم</option><option value="a friendly wink">چشمک</option><option value="looking away into the distance">نگاه به دور</option></select><input type="text" class="other" id="pr-expr-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="حالت چهره (دلخواه)"></div><div class="fld"><label for="pr-pose">ژست</label><select id="pr-pose"><option value="facing the camera straight on">رو به دوربین</option><option value="turned three-quarters toward the camera">سه‌رخ</option><option value="side profile">نیم‌رخ</option><option value="arms crossed, relaxed posture">دست به سینه</option><option value="leaning casually, looking at the camera">تکیه‌داده</option><option value="hand resting near the chin">دست زیر چانه</option><option value="hands in pockets">دست در جیب</option><option value="walking naturally">در حال قدم‌زدن</option><option value="sitting comfortably">نشسته</option><option value="looking over the shoulder">نگاه از روی شانه</option></select><input type="text" class="other" id="pr-pose-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="ژست (دلخواه)"></div></div>
+
+        <div class="grp">مکان و فضا</div>
+        <div class="fld"><label for="pr-loc">عکس کجا باشه؟</label><select id="pr-loc"><option value="a clean studio with a soft seamless backdrop">استودیو ساده</option><option value="a modern bright office">دفتر کار مدرن</option><option value="a cozy cafe with warm ambient light">کافه</option><option value="a stylish city street">خیابان شهر</option><option value="a library with bookshelves">کتابخانه</option><option value="a sandy beach by the sea at sunset">ساحل دریا</option><option value="a green forest with soft sunlight">جنگل و طبیعت</option><option value="snowy mountains">کوهستان</option><option value="a rooftop overlooking the city skyline at night">پشت‌بام، شب</option><option value="a historic Persian courtyard with tiles and arches">حیاط سنتی ایرانی</option><option value="a luxury car interior">داخل ماشین</option><option value="an abstract colorful gradient">پس‌زمینه گرادیان</option><option value="a blooming flower garden">باغ گل</option><option value="a golden desert with dunes">کویر</option><option value="an autumn park with falling leaves">پارک پاییزی</option><option value="a snowy winter landscape">برف زمستانی</option><option value="a traditional Persian bazaar">بازار سنتی</option><option value="an art gallery">موزه و گالری</option><option value="a modern gym">باشگاه ورزشی</option><option value="a music recording studio">استودیو موسیقی</option><option value="a calm lake with mountains behind">کنار دریاچه</option><option value="Naqsh-e Jahan Square in Isfahan">میدان نقش جهان</option><option value="a futuristic neon city">شهر آینده‌نگر</option><option value="a stylish kitchen or restaurant">آشپزخانه و رستوران</option><option value="an airport or travel scene">فرودگاه و سفر</option><option value="an open field under a blue sky">فضای باز با آسمان آبی</option></select><input type="text" class="other" id="pr-loc-o" placeholder="مکان دلخواه، مثلا: جلوی برج میلاد" aria-label="عکس کجا باشه؟ (دلخواه)"></div>
+        <div class="row2"><div class="fld"><label for="pr-light">نور</label><select id="pr-light"><option value="soft natural daylight">نور روز</option><option value="warm golden-hour sunlight">غروب طلایی</option><option value="clean professional studio lighting">نور استودیو</option><option value="moody cinematic lighting">سینمایی و تیره</option><option value="neon city lights at night">نئون شب</option><option value="soft window light">نور پنجره</option><option value="dramatic rim backlight">نور از پشت</option><option value="chiaroscuro lighting">سایه‌روشن هنری</option><option value="soft overcast light">ابری و ملایم</option></select><input type="text" class="other" id="pr-light-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="نور (دلخواه)"></div><div class="fld"><label for="pr-shot">قاب</label><select id="pr-shot"><option value="head-and-shoulders close-up">سر و شانه</option><option value="tight face close-up">نزدیک صورت</option><option value="chest-up portrait">تا سینه</option><option value="half-body shot">نیم‌تنه</option><option value="three-quarter-length shot">تا زانو</option><option value="full-body shot">تمام‌قد</option></select><input type="text" class="other" id="pr-shot-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="قاب (دلخواه)"></div></div>
+
+        <div class="grp">سبک</div>
+        <div class="row2"><div class="fld"><label for="pr-style">سبک تصویر</label><select id="pr-style"><option value="Professional Business Headshot">عکس رسمی حرفه‌ای</option><option value="Cinematic Portrait">پرتره سینمایی</option><option value="Editorial Fashion Portrait">پرتره مد و فشن</option><option value="3D Pixar-style Avatar">آواتار سه‌بعدی پیکسار</option><option value="Anime Illustration">انیمه</option><option value="Minimal Vector Avatar">آواتار وکتور مینیمال</option><option value="Oil Painting Portrait">نقاشی رنگ‌روغن</option><option value="Cyberpunk Neon Portrait">سایبرپانک نئون</option><option value="Ultra-realistic studio photograph">واقع‌گرایانه استودیویی</option><option value="Watercolor Portrait">آبرنگ</option><option value="Pencil Sketch Portrait">طراحی مداد</option><option value="Comic Book Illustration">کمیک و کارتونی</option><option value="Pixel Art Avatar">پیکسل‌آرت</option><option value="Classic Black and White Portrait">سیاه‌وسفید کلاسیک</option><option value="Fantasy Portrait">فانتزی</option><option value="Pop Art Portrait">هنر پاپ</option></select><input type="text" class="other" id="pr-style-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="سبک تصویر (دلخواه)"></div><div class="fld"><label for="pr-retouch">روتوش</label><select id="pr-retouch"><option value="natural skin texture, no retouching look">طبیعی</option><option value="light, subtle retouching">ملایم</option><option value="polished magazine-level retouching">حرفه‌ای مجله‌ای</option><option value="absolutely no changes to the face">بدون هیچ تغییری در چهره</option></select><input type="text" class="other" id="pr-retouch-o" placeholder="اگه بالا نبود، اینجا بنویس" aria-label="روتوش (دلخواه)"></div></div>
+        <div class="grp">رنگ‌ها</div>
+        <div class="pal" data-pal="profile"></div>
+        <div class="custom"><span>رنگ دلخواه:</span><input type="color" id="pr-custom" value="#FFC21A" aria-label="رنگ دلخواه"></div>
+        <div class="hex" id="pr-hex"></div>
+        <label for="pr-colortxt">رنگ دلخواه دیگه‌ای هست؟ <small>(اگه بنویسی جایگزین رنگ‌های بالا می‌شه)</small></label>
+        <input type="text" id="pr-colortxt" placeholder="مثلا: آبی نفتی و نقره‌ای">
+        <div class="grp">اندازه</div>
+        <div class="fld"><label for="pr-ratio">اندازه تصویر</label><select id="pr-ratio"><option value="1:1 square, 1024x1024">1:1 مربع</option><option value="4:5 portrait, 1080x1350">4:5 عمودی</option><option value="3:4 portrait, 1200x1600">3:4 عمودی</option><option value="2:3 portrait, 1000x1500">2:3 عمودی</option><option value="9:16 vertical, 1080x1920">9:16 استوری</option><option value="16:9 landscape, 1920x1080">16:9 افقی / کاور</option><option value="3:1 wide banner, 1500x500">3:1 کاور شبکه</option></select><input type="text" class="other" id="pr-ratio-o" placeholder="اندازه دلخواه، مثلا 800x800" aria-label="اندازه تصویر (دلخواه)"></div>
+        <div class="actions"><button class="btn" id="pr-go">ساخت پرامپت</button><button class="btn ghost" id="pr-reset" type="button">پاک کردن</button></div>
+      </div>
+    </div>
+
+    <div class="panel out" id="outbox">
+      <h3>پرامپت آماده</h3>
+      <button class="btn big" data-copy="result" id="copy-main">کپی پرامپت</button>
+      <pre id="result" title="برای کپی لمس کن">فرم را پر کن و «ساخت پرامپت» را بزن.</pre>
+      <p class="note">پرامپت به انگلیسی ساخته می‌شود تا نتیجه بهتر باشد. اگر عکس خودت را ادیت می‌کنی، عکس را همراه پرامپت به هوش مصنوعی بده.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="support"><div class="wrap">
+  <div class="support">
+    <div><h2>پشتیبانی</h2></div>
+    <div><a class="num" href="tel:+989367495875" aria-label="تماس با 09367495875">0936 749 5875</a><div class="btns"><a class="btn" href="tel:+989367495875">📞 تماس</a><a class="btn" href="sms:+989367495875" style="background:#fff;color:var(--ink)">✉️ پیامک</a></div></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© Sajjad Fatemi · سجاد فاطمی</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const PLACEHOLDER = 'فرم را پر کن و «ساخت پرامپت» را بزن.';
+const PALETTES = [
+ {n:'زرد و سفید',c:['#FFC21A','#FFFFFF','#1F1B0F']},
+ {n:'بنفش و آبی',c:['#4921A0','#298FE9','#E7E8EC']},
+ {n:'ارغوانی و عاجی',c:['#482447','#F5F0ED','#E5E2E6']},
+ {n:'زرشکی و آبی پودری',c:['#8D163C','#71B7E8','#F7F0E7']},
+ {n:'سبز و کرم',c:['#1F5F4A','#E8D9B5','#F4F1E8']},
+ {n:'مشکی و طلایی',c:['#111111','#C9A24B','#F2EEE6']}
+];
+const sel = {poster:PALETTES[0].c.slice(), profile:PALETTES[0].c.slice()};
+const hexEl = {poster:'po-hex', profile:'pr-hex'};
+function showHex(k){document.getElementById(hexEl[k]).textContent = sel[k].join('  ')}
+document.querySelectorAll('[data-pal]').forEach(box=>{
+  const k = box.dataset.pal;
+  PALETTES.forEach((p,i)=>{
+    const b = document.createElement('button');
+    b.type='button'; b.className='chip'; b.setAttribute('aria-pressed', i===0);
+    b.innerHTML = '<span class="sw">'+p.c.map(c=>'<i style="background:'+c+'"></i>').join('')+'</span>'+p.n;
+    b.onclick = ()=>{box.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');sel[k]=p.c.slice();showHex(k)};
+    box.appendChild(b);
+  });
+  showHex(k);
+});
+[['po-custom','poster'],['pr-custom','profile']].forEach(([id,k])=>{
+  document.getElementById(id).addEventListener('input',e=>{
+    document.querySelectorAll('[data-pal="'+k+'"] .chip').forEach(x=>x.setAttribute('aria-pressed','false'));
+    sel[k]=[e.target.value.toUpperCase()]; showHex(k);
+  });
+});
+
+const $ = id => document.getElementById(id).value.trim();
+const pick = id => $(id+'-o') || $(id);
+const out = document.getElementById('result');
+
+function showResult(text){
+  out.textContent = text;
+  if(window.matchMedia('(max-width:860px)').matches){
+    document.getElementById('outbox').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+}
+
+document.getElementById('po-go').onclick = ()=>{
+  if(!$('po-topic') || !$('po-head')){toast('موضوع و عنوان اصلی را وارد کن');return}
+  const size = pick('po-size');
+  const [ratio,px] = size.includes(' — ') ? size.split(' — ') : [size,size];
+  const colors = $('po-colortxt') || sel.poster.join(', ');
+  showResult([
+`You are a senior art director and professional graphic designer.`,
+`Create an original premium ${ratio} poster background for: ${$('po-topic')}${$('po-brand')?' (brand: '+$('po-brand')+')':''}.`,
+`GOAL: ${pick('po-goal')}.`,
+`ART DIRECTION: ${pick('po-style')} style, ${pick('po-mood')} mood, clear visual hierarchy, strong single focal point, intentional negative space.`,
+`COMPOSITION: ${pick('po-comp')}. BACKGROUND: ${pick('po-bg')}.`,
+`COLOR PALETTE: ${colors}.`,
+`MAIN SUBJECT: ${$('po-subject') || 'a single hero subject that fits the topic'}.`,
+`TEXT ZONES: Reserve clean space for the headline "${$('po-head')}"${$('po-cta')?', a call-to-action "'+$('po-cta')+'"':''}${$('po-desc')?' and short supporting text: '+$('po-desc'):''}. Keep text areas high-contrast and readable.`,
+`AVOID: clutter, random icons, cheap effects, distorted anatomy, copying any existing poster or trademark.`,
+`OUTPUT: ${px}, premium commercial quality. Generate the artwork without text, logos or watermarks so accurate Persian typography can be added separately.`
+  ].join('\n\n'));
+};
+
+document.getElementById('pr-go').onclick = ()=>{
+  const edit = $('pr-mode')==='edit';
+  const acc = pick('pr-acc');
+  const colors = $('pr-colortxt') || sel.profile.join(', ');
+  const intro = edit
+    ? `You are a professional photo retoucher and portrait artist. Edit the attached reference photo into a ${pick('pr-style')} profile picture for ${pick('pr-use')}.`
+    : `You are a professional portrait photographer and digital artist. Create a ${pick('pr-style')} profile picture for ${pick('pr-use')}.`;
+  showResult([
+intro,
+`SUBJECT: a ${pick('pr-gender')} ${pick('pr-age')}${$('pr-role')?', working as: '+$('pr-role'):''}.${$('pr-look')?' Details: '+$('pr-look')+'.':''}${edit?' Preserve the face, facial features, proportions and identity exactly as in the reference photo; only change what is described below.':' If a reference photo is attached, preserve the person\'s identity accurately.'}`,
+`OUTFIT: ${pick('pr-outfit')}${acc && acc!=='none' ? '. Accessories: '+acc : ''}.`,
+`EXPRESSION AND POSE: ${pick('pr-expr')}, ${pick('pr-pose')}.`,
+`LOCATION: ${edit?'Place the person in ':'Set in '}${pick('pr-loc')}, with believable depth, perspective and matching shadows.`,
+`LIGHTING: ${pick('pr-light')}, sharp eyes, realistic skin, ${pick('pr-retouch')}.`,
+`COMPOSITION: ${pick('pr-shot')}, face with comfortable headroom so it survives a circular crop.`,
+`COLOR PALETTE: ${colors}.`,
+`AVOID: plastic skin, extra fingers, distorted features, text, logos, watermarks, heavy filters.`,
+`OUTPUT: ${pick('pr-ratio')}, high resolution.`
+  ].join('\n\n'));
+};
+
+['po','pr'].forEach(p=>{
+  document.getElementById(p+'-reset').onclick = ()=>{
+    const id = p==='po'?'poster':'profile';
+    document.querySelectorAll('#'+id+' input[type=text],#'+id+' textarea').forEach(e=>e.value='');
+    out.textContent = PLACEHOLDER;
+  };
+});
+
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected', x===t));
+  document.getElementById('poster').hidden = t.dataset.tab!=='poster';
+  document.getElementById('profile').hidden = t.dataset.tab!=='profile';
+  out.textContent = PLACEHOLDER;
+});
+
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1800)}
+
+async function copyResult(){
+  const txt = out.textContent;
+  if(txt===PLACEHOLDER){toast('اول پرامپت را بساز');return}
+  let ok = false;
+  try{await navigator.clipboard.writeText(txt);ok=true}catch(e){
+    const a=document.createElement('textarea');a.value=txt;a.style.position='fixed';a.style.opacity='0';
+    document.body.appendChild(a);a.focus();a.select();
+    try{ok=document.execCommand('copy')}catch(_){}
+    a.remove();
+  }
+  toast(ok?'کپی شد ✓':'کپی نشد، متن را انتخاب کن');
+  if(ok){const b=document.getElementById('copy-main');b.textContent='کپی شد ✓';setTimeout(()=>b.textContent='کپی پرامپت',1500)}
+}
+document.getElementById('copy-main').onclick = copyResult;
+out.onclick = copyResult;
+</script>
+</body>
+</html>
